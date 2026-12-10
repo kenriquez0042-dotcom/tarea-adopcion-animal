@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Demostración de la librería de componentes UI del Sistema de Rescate y Adopción Animal">
+    <title>Design System | Rescate Animal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Sistema - Rescate y Adopcion Animal</h1>
+            <p>Cada peludito merece una nueva felicidad</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section>
+            <h2>1. Registro estado de animal</h2>
+            <p class="section-description">
+                Selecione la opcion deseada.
+            </p>
+
+            <div class="demo-panel">
+                <div class="button-group">
+                    <button class="button button-primary">Registrar rescate</button>
+                    <button class="button button-secondary">Ver información</button>
+                    <button class="button button-danger">Eliminar registro</button>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>2. Registro informacion peluditos</h2>
+            <p class="section-description">
+                Ingrese toda la informaciòn.
+            </p>
+
+            <div class="demo-panel">
+                <form>
+                    <div class="form-group">
+                        <label for="nombre">Nombre del animal:</label>
+                        <input type="text" id="nombre" name="nombre"
+                               placeholder="Ingrese el nombre del animal">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="tipo">Tipo de animal:</label>
+                        <select id="tipo" name="tipo">
+                            <option value="">Seleccione una opción</option>
+                            <option value="perro">Perro</option>
+                            <option value="gato">Gato</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="descripcion">Descripción:</label>
+                        <textarea id="descripcion" name="descripcion"
+                                  rows="3"
+                                  placeholder="Describa la situación del animal"></textarea>
+                    </div>
+
+                    <button type="button" class="button button-primary">
+                        Guardar información
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <section>
+            <h2>3. Tarjetas de información de animales</h2>
+            <p class="section-description">
+                Visualizaciò de animales rescatados.
+            </p>
+
+            <div class="animal-grid">
+                <article class="animal-card">
+                    <div class="animal-icon" aria-hidden="true">🐶</div>
+                    <h3>Max</h3>
+                    <p><strong>Tipo:</strong> Perro</p>
+                    <p><strong>Edad:</strong> 2 años</p>
+                    <p><strong>Estado:</strong> En recuperación</p>
+                    <button type="button" class="button button-primary">
+                        Ver detalles
+                    </button>
+                </article>
+
+                <article class="animal-card">
+                    <div class="animal-icon" aria-hidden="true">🐱</div>
+                    <h3>Luna</h3>
+                    <p><strong>Tipo:</strong> Gato</p>
+                    <p><strong>Edad:</strong> 1 año</p>
+                    <p><strong>Estado:</strong> Disponible</p>
+                    <button type="button" class="button button-primary">
+                        Ver detalles
+                    </button>
+                </article>
+
+                <article class="animal-card">
+                    <div class="animal-icon" aria-hidden="true">🐕</div>
+                    <h3>Rocky</h3>
+                    <p><strong>Tipo:</strong> Perro</p>
+                    <p><strong>Edad:</strong> 3 años</p>
+                    <p><strong>Estado:</strong> En tratamiento</p>
+                    <button type="button" class="button button-primary">
+                        Ver detalles
+                    </button>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>4. Alertas y niveles de urgencia</h2>
+            <p class="section-description">
+                Verificar deacuerdo al orden de prioridad de cada rescate.
+            </p>
+
+            <div class="demo-panel">
+                <div class="alert alert-high">
+                    Urgencia alta: animal que requiere atención inmediata.
+                </div>
+
+                <div class="alert alert-medium">
+                    Urgencia media: necesita valoración y seguimiento.
+                </div>
+
+                <div class="alert alert-low">
+                    Urgencia baja: caso estable o bajo observación.
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Karla Enriquez - Sistema de Rescate y Adopción Animal</p>
+        <p>Componentes desarrollados con HTML5 y CSS3 puro.</p>
+    </footer>
+
+</body>
+</html>
