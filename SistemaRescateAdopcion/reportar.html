@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Formulario de registro de animales rescatados">
     <title>Reportar rescate | Sistema de Rescate</title>
+    <link rel="stylesheet" href="ui-kit/style.css">
 </head>
 <body>
 
@@ -14,7 +15,7 @@
         <p>Registro de nuevos animales rescatados.</p>
     </header>
 
-    <nav aria-label="Navegación principal">
+    <nav class="main-nav" aria-label="Navegación principal">
         <ul>
             <li><a href="index.html">Inicio</a></li>
             <li><a href="reportar.html" aria-current="page">Reportar rescate</a></li>
@@ -23,87 +24,96 @@
     </nav>
 
     <main>
-        <section>
+        
+        <section class="form-section">
             <h2>Formulario de ingreso de animal rescatado</h2>
             <p>Complete los siguientes datos del animal.</p>
 
-            <form action="#" method="post">
+            <form action="#" method="post" class="form-layout">
 
-                <fieldset>
+                <fieldset class="form-card">
                     <legend>Información del animal</legend>
 
-                    <p>
+                    <div class="form-group">
                         <label for="titulo-caso">
                             Título del caso o nombre provisional:
                         </label>
-
                         <input
                             type="text"
                             id="titulo-caso"
                             name="titulo_caso"
                             placeholder="Ejemplo: Perrito encontrado"
                             required>
-                    </p>
+                    </div>
 
-                    <p>
-                        <label for="categoria">
-                            Categoría del animal:
-                        </label>
-
+                    <div class="form-group">
+                        <label for="categoria">Categoría del animal:</label>
                         <select id="categoria" name="categoria" required>
                             <option value="">Seleccione una categoría</option>
                             <option value="perros">Perros</option>
                             <option value="gatos">Gatos</option>
-                            <option value="fauna-silvestre">
-                                Fauna silvestre
-                            </option>
+                            <option value="fauna-silvestre">Fauna silvestre</option>
                         </select>
-                    </p>
+                    </div>
                 </fieldset>
 
-                <fieldset>
+                <fieldset class="form-card">
                     <legend>Urgencia médica</legend>
 
                     <p>Seleccione el nivel de urgencia:</p>
 
-                    <input type="radio" id="alta"
-                           name="urgencia" value="alta" required>
-                    <label for="alta">Alta</label>
+                    <div class="urgency-options">
+                        <label for="alta">
+                            <input type="radio" id="alta"
+                                name="urgencia" value="alta" required>
+                            Alta
+                        </label>
 
-                    <input type="radio" id="media"
-                           name="urgencia" value="media">
-                    <label for="media">Media</label>
+                        <label for="media">
+                            <input type="radio" id="media"
+                                name="urgencia" value="media">
+                            Media
+                        </label>
 
-                    <input type="radio" id="baja"
-                           name="urgencia" value="baja">
-                    <label for="baja">Baja</label>
+                        <label for="baja">
+                            <input type="radio" id="baja"
+                                name="urgencia" value="baja">
+                            Baja
+                        </label>
+                    </div>
                 </fieldset>
 
-                <fieldset>
+                <fieldset class="form-card">
                     <legend>Descripción del rescate</legend>
 
-                    <p>
+                    <div class="form-group">
                         <label for="descripcion">
                             Describa el estado en que se encontró al animal:
                         </label>
-                    </p>
 
-                    <textarea
-                        id="descripcion"
-                        name="descripcion"
-                        rows="6"
-                        cols="50"
-                        placeholder="Describa las condiciones del animal..."
-                        required></textarea>
+                        <textarea
+                            id="descripcion"
+                            name="descripcion"
+                            rows="6"
+                            placeholder="Describa las condiciones del animal..."
+                            required></textarea>
+                    </div>
                 </fieldset>
 
-                <p>
-                    <button type="submit">Registrar rescate</button>
-                    <button type="reset">Limpiar formulario</button>
-                </p>
+                <div class="button-group">
+                    <button type="submit" class="button button-primary">
+                        Registrar rescate
+                    </button>
+
+                    <button type="reset" class="button button-secondary">
+                        Limpiar formulario
+                    </button>
+                </div>
 
             </form>
         </section>
+
+
     </main>
 
     <footer>
